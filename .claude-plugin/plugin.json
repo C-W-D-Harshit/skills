@@ -8,6 +8,6 @@
   },
   "repository": "https://github.com/C-W-D-Harshit/skills",
   "license": "MIT",
-  "keywords": ["skills", "billing", "subscriptions", "payments", "webhooks", "audit"],
-  "skills": ["./skills/billing-audit"]
+  "keywords": ["skills", "billing", "subscriptions", "payments", "webhooks", "audit", "copywriting", "ux-writing", "microcopy"],
+  "skills": ["./skills/billing-audit", "./skills/product-copywriting"]
 }

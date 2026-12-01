@@ -5,6 +5,7 @@ Agent skills I use on real projects. They work with Claude Code, Codex, and any 
 ## Skills
 
 - **[billing-audit](./skills/billing-audit/SKILL.md)**: Checks your payments and subscriptions for the edge cases agents usually miss, and reports what's wrong, worst first, with file references.
+- **[product-copywriting](./skills/product-copywriting/SKILL.md)**: Writes, edits, and audits in-app product UI copy in the voice you pick: headers, buttons, empty states, modals, errors, and helper text.
 
 ## Install
 
